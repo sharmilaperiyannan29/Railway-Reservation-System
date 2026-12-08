@@ -147,16 +147,3 @@ Thus the project to develop Railway Reservation system was developed using Star 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
